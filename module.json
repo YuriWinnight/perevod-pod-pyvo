@@ -1,0 +1,181 @@
+{
+  "id": "perevod-pod-pyvo",
+  "title": "Перевод под Пыво",
+  "version": "1.0.0",
+  "url": "https://github.com/YuriWinnight/perevod-pod-pyvo",
+  "manifest": "https://github.com/YuriWinnight/perevod-pod-pyvo/releases/latest/download/module.json",
+  "download": "https://github.com/YuriWinnight/perevod-pod-pyvo/archive/refs/tags/v1.0.0.zip",
+  "compatibility": {
+    "minimum": "11",
+    "verified": "11"
+  },
+  "esmodules": ["pf1-spell-levels.mjs"],
+  "packFolders": [
+    {
+      "name": "Перевод под Пыво",
+      "sorting": "m",
+      "color": "#6f4e37",
+      "packs": [
+        "Spells",
+        "Feats",
+        "Traits",
+        "Items",
+        "Races",
+        "classes",
+        "Effects",
+        "Macros",
+        "features",
+        "features_npc",
+        "characters",
+        "journals",
+        "Tables"
+      ],
+      "folders": []
+    }
+  ],
+  "packs": [
+    {
+      "name": "Spells",
+      "label": "Заклинания",
+      "path": "packs/Spells",
+      "type": "Item",
+      "system": "pf1",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "Feats",
+      "label": "Черты",
+      "path": "packs/Feats",
+      "type": "Item",
+      "system": "pf1",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "Traits",
+      "label": "Штрихи",
+      "path": "packs/Traits",
+      "type": "Item",
+      "system": "pf1",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "Items",
+      "label": "Предметы",
+      "path": "packs/Items",
+      "type": "Item",
+      "system": "pf1",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "Races",
+      "label": "Народы",
+      "path": "packs/Races",
+      "type": "Item",
+      "system": "pf1",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "classes",
+      "label": "Классы",
+      "path": "packs/classes",
+      "type": "Item",
+      "system": "pf1",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "Effects",
+      "label": "Эффекты",
+      "path": "packs/Effects",
+      "type": "Item",
+      "system": "pf1",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "Macros",
+      "label": "Макросы",
+      "path": "packs/Macros",
+      "type": "Macro",
+      "system": "pf1",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "features",
+      "label": "Особенности",
+      "path": "packs/features",
+      "type": "Item",
+      "system": "pf1",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "features_npc",
+      "label": "Особенности НПС",
+      "path": "packs/features_npc",
+      "type": "Item",
+      "system": "pf1",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "characters",
+      "label": "Персонажи",
+      "path": "packs/characters",
+      "type": "Actor",
+      "system": "pf1",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "journals",
+      "label": "Журналы",
+      "path": "packs/journals",
+      "type": "JournalEntry",
+      "system": "pf1",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "Tables",
+      "label": "Таблицы",
+      "path": "packs/Tables",
+      "type": "RollTable",
+      "system": "pf1",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ]
+}
